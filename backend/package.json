@@ -1,0 +1,9 @@
+{
+  "name": "maintenance-issue-logger-backend",
+  "version": "1.0.0",
+  "description": "Migration scripts for Maintenance Issue Logger",
+  "private": true,
+  "scripts": {
+    "migrate": "echo 'Run the SQL files in backend/migrations/ in your Supabase SQL Editor'"
+  }
+}
